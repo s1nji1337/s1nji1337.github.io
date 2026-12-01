@@ -32,9 +32,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function calculateTotal() {
         let quantity = parseInt(quantityInput.value, 10);
+
+        // ПРОВЕРКА: Если поле пустое, введены буквы или отрицательное число
         if (isNaN(quantity) || quantity < 1) {
-            quantity = 1;
+            resultDisplay.textContent = 'Ошибка: Количество должно быть больше 0';
+            resultDisplay.classList.add('error'); // Добавляем класс для красного цвета
+            return; // Останавливаем расчет
         }
+
+        // Если всё ок — убираем красный цвет (возвращаем зеленый)
+        resultDisplay.classList.remove('error');
 
         const selectedType = document.querySelector('input[name="serviceType"]:checked').value;
         let totalPrice = basePrices[selectedType];
