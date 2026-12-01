@@ -1,1 +1,107 @@
+/* Общие стили для страницы */
+body { 
+    font-family: Arial, Helvetica, sans-serif; 
+    background-color: #f4f4f9; 
+    padding: 20px; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
 
+/* Контейнер калькулятора */
+.container { 
+    background: #ffffff; 
+    padding: 25px; 
+    border-radius: 8px; 
+    width: 100%;
+    max-width: 400px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Группы полей ввода */
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 8px; 
+    font-weight: bold; 
+    color: #444;
+}
+
+/* Стили для радиокнопок */
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-group label { 
+    font-weight: normal; 
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* Стили для поля ввода количества и селекта */
+input[type="number"], 
+select { 
+    width: 100%; 
+    padding: 10px; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input[type="number"]:focus,
+select:focus {
+    outline: none;
+    border-color: #0056b3;
+}
+
+/* Стили для чекбокса */
+.checkbox-label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+}
+
+/* Класс для скрытия элементов */
+.hidden { 
+    display: none; 
+}
+
+/* Блок вывода результата */
+.result { 
+    margin-top: 25px; 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: #28a745; 
+    text-align: center; 
+    padding: 15px;
+    background-color: #e9f7ef;
+    border-radius: 6px;
+    border: 1px solid #c3e6cb;
+}
