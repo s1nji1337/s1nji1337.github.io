@@ -105,3 +105,10 @@ select:focus {
     border-radius: 6px;
     border: 1px solid #c3e6cb;
 }
+
+/* Стили для сообщения об ошибке */
+.result.error {
+    color: #dc3545; /* Красный текст */
+    background-color: #f8d7da; /* Светло-красный фон */
+    border-color: #f5c6cb;
+}
